@@ -1,0 +1,52 @@
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+
+@font-face {
+  font-family: 'HelveticaNeue';
+  src: url('./assets/fonts/HelveticaNeueBold.otf');
+  font-weight: 700;
+}
+
+@font-face {
+  font-family: 'HelveticaNeue';
+  src: url('./assets/fonts/HelveticaNeueMedium.otf');
+  font-weight: 500;
+}
+
+body {
+  font-family: 'HelveticaNeue', sans-serif;
+}
+
+.item-after::after {
+  content: '* highly rated';
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  padding: 0.25rem 0.5rem;
+  background-color: white;
+  border-radius: 3.5rem;
+  font-weight: 500;
+}
+
+.chosen {
+  border: 1px solid black;
+}
+
+.required {
+  pointer-events: none;
+  border-color: #c1c1c1;
+  color: #c1c1c1;
+  background-color: #f5f5f5;
+}
+
+@layer utilities {
+  .border-select-border {
+    border-color: #c1c1c1;
+  }
+  
+  .bg-input-main {
+    background-color: #f7f7f7;
+  }
+}
